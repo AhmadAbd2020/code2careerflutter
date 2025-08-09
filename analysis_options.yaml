@@ -1,0 +1,52 @@
+# analysis_options.yaml
+
+# Activate Flutter's recommended lints.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"  # Ignore generated files
+
+linter:
+  rules:
+    # Flutter & Dart style improvements
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    prefer_const_declarations: true
+    prefer_final_fields: true
+    prefer_final_locals: true
+    prefer_single_quotes: true
+    avoid_unnecessary_containers: true
+    sized_box_for_whitespace: true
+    use_key_in_widget_constructors: true
+    always_use_package_imports: true
+    sort_child_properties_last: true
+    unnecessary_this: true
+
+    # Trailing commas in multi-line collection literals & parameter lists
+    require_trailing_commas: true
+
+    # Additional safety / best practices
+    avoid_print: true
+    avoid_empty_else: true
+    avoid_returning_null: true
+    avoid_types_on_closure_parameters: true
+    unnecessary_new: true
+    unnecessary_const: true
+    omit_local_variable_types: false  # Keep explicit types for clarity if you prefer
+    constant_identifier_names: false  # Allow ALL_CAPS for constants
+    prefer_typing_uninitialized_variables: true
+    always_declare_return_types: true
+
+    # Code quality
+    no_logic_in_create_state: true
+    avoid_classes_with_only_static_members: true
+
+    # Null-safety checks
+    avoid_returning_null_for_future: true
+    avoid_returning_null_for_void: true
+
+# Formatter config (⚠️ Dart's built-in formatter does not support custom settings here,
+# so this won't do anything for `dart format`. Trailing commas work via linter only.)
+formatter:
+  trailing_commas: preserve
