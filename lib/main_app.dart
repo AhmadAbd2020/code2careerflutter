@@ -1,4 +1,4 @@
-import 'package:code2careerflutter/assignment_six/home_screen.dart';
+import 'package:code2careerflutter/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 
 class MainApp extends StatelessWidget {
@@ -6,7 +6,7 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return const MaterialApp(
       debugShowCheckedModeBanner: false,
       home: HomeScreen(),
     );
